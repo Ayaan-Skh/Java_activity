@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE glassfish-web-app PUBLIC "-//GlassFish.org//DTD GlassFish Application Server 3.1 Servlet 3.0//EN" 
+"http://glassfish.org/dtds/glassfish-web-app_3_0-1.dtd">
+<glassfish-web-app error-url="">
+    
+    <!-- Context Root -->
+    <context-root>/EmployeeManagementSystem</context-root>
+    
+    <!-- JDBC Resource Mapping -->
+    <resource-ref>
+        <res-ref-name>jdbc/employeeDB</res-ref-name>
+        <jndi-name>jdbc/employeeDB</jndi-name>
+    </resource-ref>
+    
+    <!-- Class Loader Configuration -->
+    <class-loader delegate="true"/>
+    
+    <!-- JSP Configuration -->
+    <jsp-config>
+        <property name="keepgenerated" value="true">
+            <description>Keep generated servlets</description>
+        </property>
+    </jsp-config>
+    
+</glassfish-web-app>
